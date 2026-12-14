@@ -1,0 +1,199 @@
+@import "tailwindcss";
+@import "../styles/site.css" layer(base);
+
+@custom-variant dark (&:is(.dark *));
+
+/* shadcn tokens, mapped onto the site palette in site.css. --muted, --radius and --radius-lg already belong to site.css. */
+:root {
+  --background: var(--bg);
+  --foreground: var(--ink);
+  --card: var(--surface);
+  --card-foreground: var(--ink);
+  --primary: var(--teal-700);
+  --primary-foreground: #fff;
+  --secondary: var(--slate-100);
+  --secondary-foreground: var(--ink);
+  --accent: var(--amber-100);
+  --accent-foreground: var(--amber-700);
+  --border: var(--line);
+  --input: var(--slate-300);
+  --ring: var(--amber-400);
+}
+
+@theme inline {
+  --font-sans: Manrope, "Avenir Next", ui-sans-serif, sans-serif;
+  --font-display: "Bricolage Grotesque", "Avenir Next", ui-sans-serif, sans-serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--slate-100);
+  --color-muted-foreground: var(--slate-700);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+}
+
+/* The cinematic hero ships blue. Inside .pp-hero its blues read as PotsPay teal and its indigos as amber. */
+.pp-hero {
+  --color-blue-50: #f0fdfa;
+  --color-blue-100: #ccfbf1;
+  --color-blue-200: #99f6e4;
+  --color-blue-300: #5eead4;
+  --color-blue-400: #2dd4bf;
+  --color-blue-500: #14b8a6;
+  --color-blue-600: #0d9488;
+  --color-indigo-300: #fcd34d;
+  --color-indigo-400: #fbbf24;
+  --color-indigo-500: #f59e0b;
+  --color-purple-500: #f59e0b;
+  --dh-accent: #0f766e;
+  --dh-faint: #fbbf24;
+}
+.pp-hero .premium-depth-card {
+  background: linear-gradient(145deg, #115e59 0%, #06201d 100%);
+}
+.pp-hero .card-cover-overlay {
+  background: #0b1f1d;
+}
+.pp-hero .progress-ring {
+  stroke: #fbbf24;
+}
+.pp-hero [class*="rgba(37,99,255,0.22)"] {
+  background: radial-gradient(ellipse at top, rgba(45, 212, 191, 0.22), transparent 55%);
+}
+/* Without the dither wave the CTA is centred and the docked cover card would sit on it; keep it in the top band. */
+.pp-hero .cta-wrapper {
+  top: 0;
+  justify-content: flex-start;
+  padding-top: calc(var(--header, 72px) + 1.25rem);
+  padding-bottom: 0;
+}
+.pp-hero .cta-wrapper h2 {
+  font-size: clamp(1.9rem, 4.4vw, 3.6rem);
+  margin-bottom: 0.5rem;
+}
+.pp-hero .cta-wrapper p {
+  margin-bottom: 1.25rem;
+}
+@media (max-width: 767px) {
+  .pp-hero .cta-wrapper p {
+    font-size: 0.95rem;
+  }
+}
+.pp-hero .bg-\[\#070b14\] {
+  background-color: #04110f;
+}
+
+/* Hero: teal mist instead of near-black */
+.pp-hero {
+  --background: #f0fdfa;
+  --foreground: #134e4a;
+  --dh-bg: #0f766e;
+}
+.pp-hero .sticky,
+.pp-hero [class*="h-screen"][class*="bg-background"] {
+  background:
+    radial-gradient(ellipse 80% 60% at 70% 20%, rgba(45, 212, 191, 0.28), transparent 55%),
+    radial-gradient(ellipse 60% 50% at 15% 80%, rgba(251, 191, 36, 0.18), transparent 50%),
+    linear-gradient(180deg, #f0fdfa 0%, #ccfbf1 45%, #99f6e4 100%) !important;
+}
+.pp-hero .text-silver-matte,
+.pp-hero .text-card-silver-matte {
+  background: none !important;
+  -webkit-background-clip: unset !important;
+  background-clip: unset !important;
+  color: #134e4a !important;
+  -webkit-text-fill-color: #134e4a !important;
+}
+.pp-hero .premium-depth-card {
+  background: linear-gradient(145deg, #0d9488 0%, #115e59 42%, #0f766e 100%) !important;
+  box-shadow: 0 30px 80px rgba(15, 118, 110, 0.28) !important;
+}
+.pp-hero .card-cover-overlay {
+  background: #0f766e !important;
+}
+.pp-hero .bg-\[\#070b14\],
+.pp-hero .bg-\[\#09122B\] {
+  background-color: #115e59 !important;
+}
+.pp-hero .cta-wrapper h2 {
+  color: #134e4a !important;
+}
+.pp-hero .cta-wrapper p {
+  color: #475569 !important;
+}
+
+/* PotsPay boot splash */
+.pp-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(ellipse 70% 50% at 50% 40%, rgba(45, 212, 191, 0.35), transparent 60%),
+    linear-gradient(160deg, #0f766e 0%, #115e59 45%, #06201d 100%);
+  color: #fff;
+  transition: opacity 420ms ease, visibility 420ms ease;
+}
+.pp-loader.is-leaving {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+.pp-loader-inner {
+  text-align: center;
+  padding: 24px;
+}
+.pp-loader-mark {
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 18px;
+  animation: pp-pop 1.1s ease-in-out infinite;
+}
+.pp-loader-name {
+  font-family: var(--display);
+  font-size: clamp(2rem, 5vw, 2.75rem);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  margin: 0;
+}
+.pp-loader-tag {
+  margin: 8px 0 0;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.95rem;
+}
+.pp-loader-bar {
+  width: min(220px, 60vw);
+  height: 3px;
+  margin: 28px auto 0;
+  border-radius: 99px;
+  background: rgba(255, 255, 255, 0.2);
+  overflow: hidden;
+}
+.pp-loader-bar span {
+  display: block;
+  height: 100%;
+  width: 40%;
+  border-radius: inherit;
+  background: #fbbf24;
+  animation: pp-slide 1s ease-in-out infinite;
+}
+@keyframes pp-pop {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-6px) scale(1.04); }
+}
+@keyframes pp-slide {
+  0% { transform: translateX(-120%); }
+  100% { transform: translateX(280%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pp-loader-mark, .pp-loader-bar span { animation: none; }
+}
