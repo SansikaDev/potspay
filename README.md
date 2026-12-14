@@ -16,9 +16,9 @@ npm run typecheck
 
 See `.env.example`. On Vercel, set:
 
-- `NEXT_PUBLIC_DEMO_URL` — web app (Try the demo + QR). Defaults to the live demo if unset.
-- `NEXT_PUBLIC_CONTACT_EMAIL` — partners mailto (optional)
-- `NEXT_PUBLIC_CONTACT_WHATSAPP` — digits only (optional)
+- `NEXT_PUBLIC_DEMO_URL` - web app (Try the demo + QR). Defaults to the live demo if unset.
+- `NEXT_PUBLIC_CONTACT_EMAIL` - partners mailto (optional)
+- `NEXT_PUBLIC_CONTACT_WHATSAPP` - digits only (optional)
 
 Routes: `/`, `/guide`, `/partners`.
 

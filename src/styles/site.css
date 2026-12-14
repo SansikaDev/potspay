@@ -632,7 +632,7 @@ html.motion .jar-fill.is-pouring::after {
 }
 .cta-band .btn-ghost:hover { background: rgba(255, 255, 255, 0.08); color: #fff; }
 
-/* Bloom Field (21st.dev mesh) — painted by src/lib/bloom-field.ts */
+/* Bloom Field (21st.dev mesh) - painted by src/lib/bloom-field.ts */
 .bloom-field {
   isolation: isolate;
 }

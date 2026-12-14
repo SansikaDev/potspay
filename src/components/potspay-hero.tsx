@@ -37,7 +37,7 @@ export function PotsPayHero() {
       cardHeading="Every order. Real profit."
       cardDescription={
         <>
-          Paste the chat. <span className="font-semibold text-white">PotsPay</span> shows what you earned — then splits
+          Paste the chat. <span className="font-semibold text-white">PotsPay</span> shows what you earned - then splits
           the payment into four pots.
         </>
       }

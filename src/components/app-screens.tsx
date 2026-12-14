@@ -10,7 +10,7 @@ import { cn } from "@/lib/utils";
 gsap.registerPlugin(ScrollTrigger);
 
 const SCREENS = [
-  { src: "/assets/screens/onb-0.jpg", title: "Start", body: "Name, currency, pots — or jump into the demo." },
+  { src: "/assets/screens/onb-0.jpg", title: "Start", body: "Name, currency, pots - or jump into the demo." },
   { src: "/assets/screens/add.jpg", title: "Paste", body: "Drop the chat. The order drafts itself." },
   { src: "/assets/screens/home.jpg", title: "Home", body: "What’s owed. What’s profit. What’s in the pots." },
   { src: "/assets/screens/orders.jpg", title: "Orders", body: "Deposit due. Part-paid. Overdue." },

@@ -22,7 +22,7 @@ export default function PartnersPage() {
         <div className="wrap">
           <div className="letter" data-stagger>
             <p>For clubs, markets, suppliers and teachers. No fee. No form. Share the demo bakery.</p>
-            <p>On-device. Offline. No accounts. Records money already received — doesn’t move funds.</p>
+            <p>On-device. Offline. No accounts. Records money already received - doesn’t move funds.</p>
           </div>
 
           <div className="partners-qr" data-rise>

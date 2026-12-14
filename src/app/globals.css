@@ -104,13 +104,25 @@
     radial-gradient(ellipse 60% 50% at 15% 80%, rgba(251, 191, 36, 0.18), transparent 50%),
     linear-gradient(180deg, #f0fdfa 0%, #ccfbf1 45%, #99f6e4 100%) !important;
 }
-.pp-hero .text-silver-matte,
-.pp-hero .text-card-silver-matte {
+/* Opening headlines on the light mist */
+.pp-hero .text-silver-matte {
   background: none !important;
   -webkit-background-clip: unset !important;
   background-clip: unset !important;
   color: #134e4a !important;
   -webkit-text-fill-color: #134e4a !important;
+  filter: none !important;
+}
+/* Big POTSPAY on the dark teal card - bright so it reads */
+.pp-hero .text-card-silver-matte {
+  background: linear-gradient(180deg, #ffffff 0%, #ccfbf1 55%, #fbbf24 140%) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  color: transparent !important;
+  filter:
+    drop-shadow(0 12px 24px rgba(0, 0, 0, 0.35))
+    drop-shadow(0 2px 0 rgba(15, 118, 110, 0.5)) !important;
 }
 .pp-hero .premium-depth-card {
   background: linear-gradient(145deg, #0d9488 0%, #115e59 42%, #0f766e 100%) !important;

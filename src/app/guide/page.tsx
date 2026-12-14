@@ -47,7 +47,7 @@ export default function GuidePage() {
             <blockquote className="sample">
               <strong>Paste this</strong>
               <p>
-                Hi! It&apos;s Sarah. 2 dozen vanilla cupcakes and a chocolate birthday cake for Saturday — Happy 30th Mia
+                Hi! It&apos;s Sarah. 2 dozen vanilla cupcakes and a chocolate birthday cake for Saturday - Happy 30th Mia
                 in pink. About £85. Pickup 3pm. Thanks!
               </p>
             </blockquote>

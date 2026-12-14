@@ -11,10 +11,10 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: {
-    default: "PotsPay — Paste the order. See the real profit.",
-    template: "%s — PotsPay",
+    default: "PotsPay - Paste the order. See the real profit.",
+    template: "%s - PotsPay",
   },
-  description: "Paste the order. See the real profit. PotsPay for bakers and home businesses — try the demo on your phone.",
+  description: "Paste the order. See the real profit. PotsPay for bakers and home businesses - try the demo on your phone.",
   icons: { icon: "/assets/favicon.svg" },
 };
 

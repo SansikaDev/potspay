@@ -26,7 +26,7 @@ export default function HomePage() {
           <div className="cards" data-stagger>
             <article className="card">
               <h3>Guessed price</h3>
-              <p>Materials, time, delivery — never in one sum.</p>
+              <p>Materials, time, delivery - never in one sum.</p>
             </article>
             <article className="card">
               <h3>Quiet deposit</h3>
@@ -149,7 +149,7 @@ export default function HomePage() {
           </div>
           <ul className="check-list pitch-facts" data-rise>
             <li>On the device. Works offline. No account.</li>
-            <li>You record money already received — PotsPay doesn’t charge cards.</li>
+            <li>You record money already received - PotsPay doesn’t charge cards.</li>
             <li>Tax pot is a % you choose. Not tax advice.</li>
           </ul>
         </div>

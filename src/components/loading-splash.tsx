@@ -85,7 +85,7 @@ export function LoadingSplash() {
       aria-label="Loading PotsPay"
     >
       <div className="pp-loader-stage">
-        {/* Phase 1 — brand */}
+        {/* Phase 1 - brand */}
         <div className={`pp-loader-brand${phase === "brand" ? " is-on" : ""}`} aria-hidden={phase !== "brand"}>
           <div className="pp-loader-mark">
             <BrandMark size={72} />
@@ -95,7 +95,7 @@ export function LoadingSplash() {
           <p className="pp-loader-tag">Paste the order. See the real profit.</p>
         </div>
 
-        {/* Phase 2 — app screens slide past */}
+        {/* Phase 2 - app screens slide past */}
         <div className={`pp-loader-screens${phase === "screens" || phase === "out" ? " is-on" : ""}`} aria-hidden={phase === "brand"}>
           <p className="pp-loader-screens-kicker">Opening the app</p>
           <div className="pp-loader-phone">

@@ -1,4 +1,4 @@
-/** Bloom Field mesh — same motion as 21st.dev, coloured to PotsPay (teal + amber). */
+/** Bloom Field mesh - same motion as 21st.dev, coloured to PotsPay (teal + amber). */
 
 export type BloomBlob = {
   hex: string;
