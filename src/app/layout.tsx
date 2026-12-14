@@ -5,6 +5,7 @@ import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
 import { LoadingSplash } from "@/components/loading-splash";
 import { SiteBoot } from "@/components/site-boot";
+import { demoIsExternal, demoUrl } from "@/site-config";
 
 import "./globals.css";
 
@@ -37,7 +38,11 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         {children}
         <SiteFooter />
         <div className="mobile-dock">
-          <a className="btn btn-primary" href={process.env.NEXT_PUBLIC_DEMO_URL || "/guide#open"}>
+          <a
+            className="btn btn-primary"
+            href={demoUrl}
+            {...(demoIsExternal ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+          >
             Try the demo
           </a>
         </div>
